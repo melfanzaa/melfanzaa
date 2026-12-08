@@ -9,3 +9,5 @@ UI/Product Designer from Indonesia. I design interfaces that make people want to
 Learning front-end development and looking for a UI/Product Design role.
 
 [Portfolio](https://melfanzaa.framer.website/) · [LinkedIn](https://www.linkedin.com/in/melfanzaa/) · [X](https://x.com/tinggiamatsih) · [Email](mailto:melfanza1804@gmail.com)
+
+<img width="2560" height="1197" alt="Image" src="https://github.com/user-attachments/assets/a9e481bb-9fdd-435a-bdf6-d98b4d8eb0db" />
